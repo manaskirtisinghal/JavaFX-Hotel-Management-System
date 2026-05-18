@@ -1,0 +1,45 @@
+2026-03-28T13:43:25.259430900 - Room added: 1238
+2026-03-28T13:46:27.551893800 - Room added: 130
+2026-03-28T13:48:12.439206200 - Room added: 132
+2026-03-28T13:49:26.601871800 - Room added: 134
+2026-03-29T01:08:39.260082200 - Bill generated for room: 101
+2026-03-29T01:08:45.338747 - Bill paid for room: 101
+2026-03-29T01:09:26.670077100 - Review added for room: 101
+2026-03-29T01:09:26.777914900 - Room checked out: 101
+2026-03-29T01:14:17.837067900 - Advanced booking: Room 101 by Minu
+2026-03-29T01:14:23.391419200 - Bill generated for room: 101
+2026-03-29T01:14:24.930513200 - Bill paid for room: 101
+2026-03-29T01:15:31.754956100 - Review added for room: 101
+2026-03-29T01:15:31.833055400 - Room checked out: 101
+2026-03-29T11:02:12.606878 - Bill generated for room: 102
+2026-03-29T11:03:01.380838400 - Bill paid for room: 102
+2026-03-29T11:03:19.313587600 - Review added for room: 102
+2026-03-29T11:03:19.457503300 - Room checked out: 102
+2026-03-29T11:13:35.028431100 - Bill generated for room: 103
+2026-03-29T11:13:36.676781200 - Bill paid for room: 103
+2026-03-29T11:14:35.147765200 - Review added for room: 103
+2026-03-29T11:14:35.227957200 - Room checked out: 103
+2026-03-29T11:18:48.102219600 - Advanced booking: Room 103 by Mr Simmo
+2026-03-29T12:22:31.162449500 - Bill generated for room: 103
+2026-03-29T12:52:38.453032100 - Advanced booking: Room 104 by Mr Sahani
+2026-03-29T14:58:16.878433900 - Room added: 136
+2026-03-29T14:59:49.979385900 - Advanced booking: Room 136 by Mrs. Ginny
+2026-03-29T15:00:24.307936500 - Bill generated for room: 136
+2026-03-29T15:01:01.818399400 - Bill paid for room: 136
+2026-03-29T15:01:26.330310700 - Review added for room: 136
+2026-03-29T15:01:26.405596300 - Room checked out: 136
+2026-03-29T15:01:38.066108200 - Room marked unavailable: 136
+2026-03-29T15:01:50.369369400 - Room marked available: 136
+2026-03-29T20:34:20.226659700 - Room added: 138
+2026-03-29T20:44:25.112243100 - Advanced booking: Room 101 by Mr Kalsburg
+2026-03-29T20:44:40.593672400 - Advanced booking: Room 102 by Mr Kalsburgin
+2026-03-29T21:04:55.430739300 - Room added: 140
+2026-03-29T21:07:45.820903200 - Advanced booking: Room 140 by Mr Sam
+2026-03-29T21:07:53.289266900 - Bill generated for room: 140
+2026-03-29T21:11:58.981954600 - Bill generated for room: 106
+2026-03-29T21:12:19.594818300 - Bill paid for room: 106
+2026-03-29T21:12:36.171204 - Review added for room: 106
+2026-03-29T21:12:36.229389600 - Room checked out: 106
+2026-03-29T21:13:30.795051200 - Room added: 156
+2026-03-29T21:14:39.343125700 - Bill generated for room: 101
+2026-03-29T22:48:39.131418200 - Room marked unavailable: 106
